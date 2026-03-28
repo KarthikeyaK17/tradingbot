@@ -1,0 +1,20 @@
+2026-03-28 21:51:12 | INFO     | [TradingBot] cli.py:21 - CLI Call Initiated: BTCUSDT BUY MARKET Qty: 0.01
+2026-03-28 21:51:13 | INFO     | [TradingBot] orders.py:25 - Attempting to place OrderType.MARKET OrderSide.BUY order for 0.01 BTCUSDT
+2026-03-28 21:51:14 | INFO     | [TradingBot] orders.py:42 - Successfully placed order. OrderID: 13002512384
+2026-03-28 21:55:03 | INFO     | [TradingBot] cli.py:21 - CLI Call Initiated: BTCUSDT BUY LIMIT Qty: 0.01
+2026-03-28 21:55:04 | INFO     | [TradingBot] orders.py:25 - Attempting to place OrderType.LIMIT OrderSide.BUY order for 0.01 BTCUSDT
+2026-03-28 21:55:05 | INFO     | [TradingBot] orders.py:42 - Successfully placed order. OrderID: 13002517292
+2026-03-28 21:58:19 | INFO | placing MARKET BUY order for 0.01 BTCUSDT
+2026-03-28 21:58:20 | INFO | order placed: 13002522112
+2026-03-28 21:58:25 | INFO | placing LIMIT BUY order for 0.01 BTCUSDT
+2026-03-28 21:58:26 | INFO | order placed: 13002522285
+2026-03-28 22:13:24 | INFO | placing STOP BUY order for 0.01 BTCUSDT
+2026-03-28 22:13:25 | ERROR | order failed: APIError(code=-4120): Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-03-28 22:14:48 | INFO | placing STOP BUY order for 0.01 BTCUSDT
+2026-03-28 22:14:49 | ERROR | order failed: APIError(code=-4120): Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-03-28 22:15:11 | INFO | placing STOP BUY order for 0.01 BTCUSDT
+2026-03-28 22:15:12 | ERROR | order failed: APIError(code=-4120): Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-03-28 22:23:33 | INFO | placing MARKET BUY order for 0.01 BTCUSDT
+2026-03-28 22:23:34 | INFO | order placed: 13002562920
+2026-03-28 22:25:19 | INFO | placing LIMIT SELL order for 0.01 BTCUSDT
+2026-03-28 22:25:21 | ERROR | order failed: APIError(code=-4013): Price less than min price.
